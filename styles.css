@@ -1,0 +1,202 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #f4f4f4; /* Light text for dark background */
+    background-color: #1a1a1a;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.dark-bg {
+    background-color: #222;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    color: #00bcd4; /* Accent color: Cyan */
+    margin-bottom: 20px;
+}
+
+
+  /* --- Hero Section (Great Visual Background) --- */
+.hero-section {
+    position: relative;
+    height: 100vh; /* Full viewport height */
+    background: url('../image/background.jpg') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7); /* Dark overlay for text readability */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-content h1 {
+    font-size: 4em;
+    margin-bottom: 0.1em;
+    color: white;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.hero-content h2 {
+    font-size: 1.5em;
+    color: #ff9800; /* Secondary accent: Orange */
+    margin-top: 0;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #ff9800;
+    color: #1a1a1a;
+    padding: 10px 20px;
+    margin-top: 20px;
+   text-decoration:none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #e68900;
+}
+
+/* --- Preview Section --- */
+.preview-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: left;
+    background-color: #2e2e2e;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00bcd4;
+}
+
+/* --- Attributes Section (Strength & Passion) --- */
+.attributes-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.attribute-box {
+    flex-basis: 45%;
+    padding: 25px;
+    background: #333;
+    border-radius: 8px;
+    border-top: 4px solid #ff9800;
+    text-align: center;
+}
+
+.attribute-box i {
+    font-size: 2em;
+    color: #00bcd4;
+    margin-bottom: 10px;
+}
+
+/* --- Media Hub (Photos & YouTube) --- */
+.media-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 40px;
+    gap: 40px;
+}
+
+.youtube-embed, .photo-gallery {
+    flex: 1;
+    min-width: 45%;
+    text-align: center;
+}
+
+.youtube-embed iframe {
+    width: 400px;
+    max-width: 225px;
+    height: 281px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 188, 212, 0.5);
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.photo-grid img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #111;
+    color: #888;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+}
+
+/* --- Responsive Adjustments (Basic) --- */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 3em;
+    }
+
+    .preview-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .attributes-grid, .media-content {
+        flex-direction: column;
+    }
+
+    .youtube-embed, .photo-gallery {
+        min-width: 100%;
+    }
+}
